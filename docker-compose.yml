@@ -1,0 +1,30 @@
+# Docker Setup (Optional)
+
+This is optional - you can deploy without Docker using the guides in DEPLOYMENT.md
+
+## Quick Start with Docker
+
+```bash
+# Build and run with docker-compose
+docker-compose up -d
+
+# Initialize database
+docker-compose exec backend npm run init-db
+
+# View logs
+docker-compose logs -f
+
+# Stop
+docker-compose down
+```
+
+## Production Build
+
+```bash
+# Build images
+docker build -t invoiceai-backend ./backend
+docker build -t invoiceai-frontend ./frontend
+
+# Run with production settings
+docker-compose -f docker-compose.prod.yml up -d
+```

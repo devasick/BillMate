@@ -1,0 +1,113 @@
+{
+  "common": {
+    "appName": "BillMate",
+    "welcome": "Welcome",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "create": "Create",
+    "back": "Back",
+    "next": "Next",
+    "submit": "Submit",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success"
+  },
+  "auth": {
+    "login": "Login",
+    "register": "Register",
+    "logout": "Logout",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "forgotPassword": "Forgot Password?",
+    "loginSuccess": "Login successful",
+    "registerSuccess": "Registration successful",
+    "invalidCredentials": "Invalid credentials"
+  },
+  "invoice": {
+    "invoice": "Invoice",
+    "invoices": "Invoices",
+    "invoiceNumber": "Invoice Number",
+    "invoiceDate": "Invoice Date",
+    "dueDate": "Due Date",
+    "serviceDate": "Service Date",
+    "servicePeriod": "Service Period",
+    "description": "Description",
+    "quantity": "Quantity",
+    "unitPrice": "Unit Price",
+    "netAmount": "Net Amount",
+    "vatAmount": "VAT Amount",
+    "grossAmount": "Gross Amount",
+    "total": "Total",
+    "subtotal": "Subtotal",
+    "status": "Status",
+    "draft": "Draft",
+    "sent": "Sent",
+    "paid": "Paid",
+    "overdue": "Overdue",
+    "paymentTerms": "Payment Terms",
+    "paymentDueNet": "Payment due net {{days}} days",
+    "kleinunternehmerNote": "No VAT charged according to § 19 UStG (small business regulation).",
+    "reverseChargeNote": "Reverse charge procedure applies according to § 13b UStG."
+  },
+  "client": {
+    "client": "Client",
+    "clients": "Clients",
+    "clientName": "Client Name",
+    "company": "Company",
+    "address": "Address",
+    "city": "City",
+    "postalCode": "Postal Code",
+    "country": "Country",
+    "vatNumber": "VAT Number",
+    "taxId": "Tax ID",
+    "phone": "Phone",
+    "addClient": "Add Client",
+    "editClient": "Edit Client"
+  },
+  "proposal": {
+    "proposal": "Proposal",
+    "proposals": "Proposals",
+    "generateWithAI": "Generate with AI",
+    "projectDescription": "Project Description",
+    "generatingProposal": "Generating proposal...",
+    "proposalGenerated": "Proposal generated successfully"
+  },
+  "subscription": {
+    "freePlan": "Free Plan",
+    "proPlan": "Pro Plan",
+    "upgrade": "Upgrade to Pro",
+    "manageSubscription": "Manage Subscription",
+    "invoicesRemaining": "{{count}} invoices remaining this month",
+    "unlimitedInvoices": "Unlimited invoices"
+  },
+  "settings": {
+    "settings": "Settings",
+    "businessInformation": "Business Information",
+    "companyName": "Company Name",
+    "ownerName": "Owner Name",
+    "language": "Language",
+    "isKleinunternehmer": "Small Business (§19 UStG)",
+    "bankDetails": "Bank Details",
+    "bankName": "Bank Name",
+    "iban": "IBAN",
+    "bic": "BIC/SWIFT",
+    "saveSettings": "Save Settings"
+  },
+  "errors": {
+    "somethingWentWrong": "Something went wrong",
+    "requiredField": "This field is required",
+    "invalidEmail": "Invalid email address",
+    "invalidVatNumber": "Invalid VAT number",
+    "passwordTooShort": "Password must be at least 6 characters",
+    "passwordsDoNotMatch": "Passwords do not match"
+  },
+  "validation": {
+    "required": "{{field}} is required",
+    "invalid": "Invalid {{field}}",
+    "minLength": "{{field}} must be at least {{min}} characters",
+    "maxLength": "{{field}} must not exceed {{max}} characters"
+  }
+}

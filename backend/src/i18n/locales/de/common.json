@@ -1,0 +1,113 @@
+{
+  "common": {
+    "appName": "BillMate",
+    "welcome": "Willkommen",
+    "save": "Speichern",
+    "cancel": "Abbrechen",
+    "delete": "Löschen",
+    "edit": "Bearbeiten",
+    "create": "Erstellen",
+    "back": "Zurück",
+    "next": "Weiter",
+    "submit": "Absenden",
+    "loading": "Lädt...",
+    "error": "Fehler",
+    "success": "Erfolg"
+  },
+  "auth": {
+    "login": "Anmelden",
+    "register": "Registrieren",
+    "logout": "Abmelden",
+    "email": "E-Mail",
+    "password": "Passwort",
+    "confirmPassword": "Passwort bestätigen",
+    "forgotPassword": "Passwort vergessen?",
+    "loginSuccess": "Anmeldung erfolgreich",
+    "registerSuccess": "Registrierung erfolgreich",
+    "invalidCredentials": "Ungültige Anmeldedaten"
+  },
+  "invoice": {
+    "invoice": "Rechnung",
+    "invoices": "Rechnungen",
+    "invoiceNumber": "Rechnungsnummer",
+    "invoiceDate": "Rechnungsdatum",
+    "dueDate": "Fälligkeitsdatum",
+    "serviceDate": "Leistungsdatum",
+    "servicePeriod": "Leistungszeitraum",
+    "description": "Beschreibung",
+    "quantity": "Menge",
+    "unitPrice": "Einzelpreis",
+    "netAmount": "Nettobetrag",
+    "vatAmount": "Umsatzsteuer",
+    "grossAmount": "Bruttobetrag",
+    "total": "Gesamt",
+    "subtotal": "Zwischensumme",
+    "status": "Status",
+    "draft": "Entwurf",
+    "sent": "Versendet",
+    "paid": "Bezahlt",
+    "overdue": "Überfällig",
+    "paymentTerms": "Zahlungsbedingungen",
+    "paymentDueNet": "Zahlung fällig netto {{days}} Tage",
+    "kleinunternehmerNote": "Gemäß § 19 UStG wird keine Umsatzsteuer berechnet.",
+    "reverseChargeNote": "Steuerschuldnerschaft des Leistungsempfängers gemäß § 13b UStG."
+  },
+  "client": {
+    "client": "Kunde",
+    "clients": "Kunden",
+    "clientName": "Kundenname",
+    "company": "Firma",
+    "address": "Adresse",
+    "city": "Stadt",
+    "postalCode": "Postleitzahl",
+    "country": "Land",
+    "vatNumber": "USt-IdNr.",
+    "taxId": "Steuernummer",
+    "phone": "Telefon",
+    "addClient": "Kunde hinzufügen",
+    "editClient": "Kunde bearbeiten"
+  },
+  "proposal": {
+    "proposal": "Angebot",
+    "proposals": "Angebote",
+    "generateWithAI": "Mit KI generieren",
+    "projectDescription": "Projektbeschreibung",
+    "generatingProposal": "Erstelle Angebot...",
+    "proposalGenerated": "Angebot erfolgreich erstellt"
+  },
+  "subscription": {
+    "freePlan": "Kostenlos",
+    "proPlan": "Pro",
+    "upgrade": "Auf Pro upgraden",
+    "manageSubscription": "Abo verwalten",
+    "invoicesRemaining": "{{count}} Rechnungen verbleibend diesen Monat",
+    "unlimitedInvoices": "Unbegrenzte Rechnungen"
+  },
+  "settings": {
+    "settings": "Einstellungen",
+    "businessInformation": "Geschäftsinformationen",
+    "companyName": "Firmenname",
+    "ownerName": "Inhabername",
+    "language": "Sprache",
+    "isKleinunternehmer": "Kleinunternehmer (§19 UStG)",
+    "bankDetails": "Bankverbindung",
+    "bankName": "Bankname",
+    "iban": "IBAN",
+    "bic": "BIC/SWIFT",
+    "saveSettings": "Einstellungen speichern"
+  },
+  "errors": {
+    "somethingWentWrong": "Etwas ist schiefgelaufen",
+    "requiredField": "Dieses Feld ist erforderlich",
+    "invalidEmail": "Ungültige E-Mail-Adresse",
+    "invalidVatNumber": "Ungültige USt-IdNr.",
+    "passwordTooShort": "Passwort muss mindestens 6 Zeichen lang sein",
+    "passwordsDoNotMatch": "Passwörter stimmen nicht überein"
+  },
+  "validation": {
+    "required": "{{field}} ist erforderlich",
+    "invalid": "Ungültiges {{field}}",
+    "minLength": "{{field}} muss mindestens {{min}} Zeichen lang sein",
+    "maxLength": "{{field}} darf maximal {{max}} Zeichen lang sein"
+  }
+}
